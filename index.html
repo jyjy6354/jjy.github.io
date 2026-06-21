@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>외국어 공부 도우미</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+<h1>🌍 외국어 공부 도우미</h1>
+<p>매일 꾸준히 외국어를 공부할 수 있도록 도와주는 학습 관리 앱</p>
+</header>
+
+<main class="container">
+
+<section class="card">
+<h2>📌 학습자 맞춤 서비스</h2>
+
+<label>공부할 언어</label>
+<select id="language">
+<option>영어</option>
+<option>일본어</option>
+<option>중국어</option>
+<option>스페인어</option>
+<option>프랑스어</option>
+</select>
+
+<label>현재 수준</label>
+<select id="level">
+<option>초급</option>
+<option>중급</option>
+<option>고급</option>
+</select>
+
+<button onclick="makePlan()">학습 계획 만들기</button>
+
+<div class="result">
+<h3>나의 학습 계획</h3>
+<p id="plan">언어와 수준을 선택한 뒤 계획을 만들어보세요.</p>
+</div>
+</section>
+
+<section class="card">
+<h2>🎯 목표 달성 도움 서비스</h2>
+
+<label>주간 목표 학습 시간</label>
+<input type="number" id="goal" placeholder="예: 300" />
+
+<button onclick="saveGoal()">목표 저장</button>
+
+<label>오늘 공부한 시간</label>
+<input type="number" id="studyTime" placeholder="예: 30" />
+
+<button onclick="recordStudy()">학습 기록하기</button>
+
+<div class="result">
+<h3>학습 현황</h3>
+<p id="progress">아직 기록된 학습 시간이 없습니다.</p>
+<div class="progress-box">
+<div id="progressBar"></div>
+</div>
+</div>
+</section>
+
+<section class="card">
+<h2>🔔 알림 서비스</h2>
+<button onclick="checkGoal()">목표 달성 확인</button>
+
+<div class="result">
+<p id="message">목표 달성 여부를 확인해보세요.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>Language Study App | 꾸준한 외국어 학습 습관 만들기</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
